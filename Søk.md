@@ -2,4 +2,4 @@
 
  - Hvor mange journalposter finnes det i systemet?
 
-Some Markdown text with <span style="color:blue">some *blue* text</span>.
+<font color="red">This is some text!</font>
